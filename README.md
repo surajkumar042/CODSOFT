@@ -1,25 +1,29 @@
-# CODSOFT
-CodSoft-DataScience
-# CODSOFT Data Science Internship
+# Titanic Survival Prediction
 
-This repository contains all the tasks completed during my CodSoft Data Science Internship.
+## Objective
 
-## Tasks
+Predict whether a passenger survived the Titanic disaster using Machine Learning.
 
-### Task 1 - Titanic Survival Prediction
-- Predict passenger survival using Logistic Regression.
-- Accuracy: ~81%
+## Dataset
 
-### Task 2
-(Will be added)
+Kaggle Titanic Dataset
 
-### Task 3
-(Will be added)
+## Libraries Used
 
-## Technologies Used
-- Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
+
+## Algorithm
+
+Logistic Regression
+
+## Accuracy
+
+81%
+
+## Author
+
+SURAJ KUMAR
