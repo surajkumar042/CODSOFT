@@ -1,7 +1,26 @@
 # Titanic Survival Prediction
 
-This project predicts whether a passenger survived the Titanic disaster using Machine Learning.
+## About
+This project predicts whether a passenger survived the Titanic disaster using machine learning techniques. It includes data preprocessing, exploratory data analysis, model training, and performance evaluation.
 
-Algorithm: Logistic Regression
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-Accuracy: 81%
+## Project Steps
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Model Training
+- Model Evaluation
+
+## Results
+The model successfully predicts passenger survival based on features such as age, gender, passenger class, and fare.
+
+## Author
+Suraj kumar
